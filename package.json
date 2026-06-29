@@ -1,0 +1,33 @@
+{
+  "name": "@flomisma/escrow-state-machine",
+  "version": "0.1.0",
+  "description": "Condition evaluation, release trigger logic, and dispute routing — extends @flomisma/escrow-fsm",
+  "license": "BUSL-1.1",
+  "private": false,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE", "CHANGELOG.md"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/flomisma/escrow-state-machine"
+  },
+  "keywords": ["escrow", "state-machine", "dispute", "settlement", "release-trigger"],
+  "scripts": {
+    "build": "tsc",
+    "test": "echo 'No tests yet'"
+  },
+  "dependencies": {
+    "@flomisma/escrow-fsm": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}
